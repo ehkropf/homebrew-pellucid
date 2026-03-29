@@ -1,8 +1,8 @@
 class Pellucid < Formula
   desc "Native macOS markdown viewer"
   homepage "https://github.com/ehkropf/Pellucid-Markdown-Viewer"
-  url "https://github.com/ehkropf/Pellucid-Markdown-Viewer/archive/refs/tags/v1.1.2.tar.gz"
-  sha256 "e300271e4d42d82d0bbca826829823fb0efabdf37e75b8ef82cabd1b5bd5aae0"
+  url "https://github.com/ehkropf/Pellucid-Markdown-Viewer/archive/refs/tags/v1.1.3.tar.gz"
+  sha256 "d37d810293eb2a0aaadb1d12f9a507a18632534c79d5080de766b7429b8a7e51"
   license "GPL-3.0-or-later"
 
   depends_on xcode: ["15.0", :build]
